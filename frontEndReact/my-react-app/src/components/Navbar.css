@@ -1,0 +1,124 @@
+
+.container {
+    padding: 0 0;
+    margin-right: auto;
+    height: 94px;
+    max-width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+}
+
+.imgDiv {
+    margin-left: 63px;
+    margin-top: 8px;
+}
+
+#eye {
+    margin-left: 302px;
+}
+
+.img {
+    width: 180px;
+}
+
+.lgDiv {
+    display: flex;
+    gap: 25px;
+    margin-right: 80px;
+}
+
+.button {
+    margin-left: 10px;
+    padding: 7px 7px; 
+    width: 99px;
+    background-color: #f1f1f1;
+    border: none;
+    border-radius: 5px; 
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease; 
+    font-size: 15px;
+    font-weight: bold; 
+    color: #000; 
+    background: none;
+    border: 1px solid gray;
+}
+
+.button:hover {
+    background-color: #e0e0e0;
+    color: #fff; 
+}
+
+.button-signup {
+    width: 110px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease; 
+    font-size: 15px; 
+    font-weight: bold; 
+    margin-left: 10px;
+}
+
+.button-signup:hover {
+    background-color: #0056b3; 
+    color: #fff; 
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: row;
+        height: auto;
+        align-items: center; 
+        padding: 10px;
+        justify-content: space-between; 
+    }
+
+    .imgDiv {
+        margin-left: 20px;
+        margin-top: 5px;
+    }
+
+    .lgDiv {
+        flex-direction: row; 
+        gap: 10px;
+        margin-right: 20px;
+        align-items: center; 
+    }
+
+    .button, .button-signup {
+        width: auto;
+        margin-left: 0;
+        padding: 7px 15px; 
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        flex-direction: row; 
+        height: auto;
+        align-items: center; 
+        padding: 5px;
+        justify-content: space-between; 
+    }
+
+    .imgDiv {
+        margin-left: 10px;
+        margin-top: 5px;
+    }
+
+    .lgDiv {
+        flex-direction: row;
+        gap: 5px;
+        margin-right: 10px;
+        align-items: center;
+    }
+
+    .button, .button-signup {
+        width: auto; 
+        margin-left: 0;
+        padding: 7px 10px; 
+    }
+}

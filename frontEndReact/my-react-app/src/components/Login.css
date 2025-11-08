@@ -1,0 +1,211 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.imageContainer {
+    height: calc(100vh - 60px); 
+    width: 100%;
+    position: relative; 
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+}
+
+.ig {
+    height: 100%;
+    width: 100%;
+    object-fit: cover; 
+    position: absolute; 
+    top: 0;
+    left: 0;
+    z-index: -1; 
+}
+
+.formContainer {
+    margin-top: 27px;
+    width: 430px;
+    height: 440px;
+    z-index: 1; 
+    background-color: rgba(255, 255, 255, 0.8); 
+    padding: 20px;
+    border-radius: 3px;
+    box-shadow: 0px 4px 10px white; 
+    background-color: #E5E5E5;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.formContainer p {
+    font-size: 25px;
+    text-align: center;
+    font-family: 'Circular Std Book';
+    margin-bottom: 10px;
+}
+
+.inputCred {
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.emailInput {
+    position: relative;
+    width: 100%;
+    margin-bottom: .30rem;
+}
+
+.emailInput input {
+    width: 100%;
+    padding: 0.75rem;
+    padding-left: 2.5rem; 
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    transition: all 0.3s ease; 
+}
+
+.emailInput input:focus {
+    border-color: #2a62c3; 
+    outline: none;
+    box-shadow: 0 0 5px rgba(42, 98, 195, 0.5); 
+}
+
+.emailInput i {
+    position: absolute;
+    left: 10px; 
+    top: 50%;
+    transform: translateY(-50%);
+    color: gray;
+    font-size: 1.2rem;
+}
+
+.passInput {
+    position: relative;
+    width: 100%;
+    margin-bottom: .3rem;
+    transition: all 0.3s ease; 
+}
+
+.passInput input:focus {
+    border-color: #2a62c3; 
+    outline: none;
+    box-shadow: 0 0 5px rgba(42, 98, 195, 0.5); 
+}
+
+.passInput input {
+    width: 100%;
+    padding: 0.75rem;
+    padding-left: 2.5rem; 
+    padding-right: 2.5rem; 
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.passInput i {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: gray;
+    font-size: 1.2rem;
+    cursor: pointer; 
+    pointer-events: auto; /* Ensure pointer events are enabled */
+}
+
+.passInput .fa-lock {
+    left: 10px; 
+}
+
+.passInput .fa-eye, .passInput .fa-eye-slash {
+    right: 10px;
+}
+
+.inputCheckbox {
+    display: flex;
+    align-items: center; 
+    gap: 10px;
+    margin-left: 3px;
+}
+
+.inputCheckbox input {
+    cursor: pointer;
+    transform: scale(1.2); 
+}
+
+.inputCheckbox label {
+    font-size: 1rem;
+    color: #454444; 
+    cursor: pointer; 
+}
+
+.lgRsButton {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.lgRsButton button {
+    height: 44px;
+    background: #5cb85c;
+    border: none;
+    border-radius: 2px;
+    color: white;
+    text-align: center;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.fgPass {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+    color: #4267A2;
+}
+
+.fgPass p {
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.grecaptcha-badge {
+    z-index: 1;
+    width: 256px;
+    height: 60px;
+    display: block;
+    transition: right 0.3s;
+    position: fixed;
+    bottom: 14px;
+    right: -186px;
+    box-shadow: gray 0px 0px 5px;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.grecaptcha-badge:hover {
+    width: 256px; 
+    right: -1px; 
+}
+
+.grecaptcha-badge iframe {
+    width: 256px;
+    height: 60px;
+    border: none;
+}
+
+.grecaptcha-badge .g-recaptcha-response {
+    width: 250px;
+    height: 40px;
+    border: 1px solid rgb(193, 193, 193);
+    margin: 10px 25px;
+    padding: 0px;
+    resize: none;
+    display: none;
+}
